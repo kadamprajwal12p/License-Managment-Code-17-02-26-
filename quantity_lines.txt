@@ -1,0 +1,27 @@
+39:  quantity: number;
+40:  purchased_quantity: number;
+59:  quantity: number;
+328:    // Always calculate from cost_per_user and purchased_quantity (ignore stored total_cost_inr)
+330:    const quantity = parseInt(String(purchase.purchased_quantity || 1));
+333:    const originalTotal = costPerUser * quantity;
+389:      const quantity = Number(purchase.purchased_quantity) || 0;
+392:        newStats.activeLicenses += quantity;
+395:          newStats.expiringCount += quantity;
+398:        newStats.expiredLicenses += quantity;
+401:      newStats.totalLicenses += quantity;
+410:      monthData.licenses += quantity;
+443:      const quantity = Number(purchase.purchased_quantity) || 0;
+445:      totalLicenseCount += quantity;
+448:        activeLicenseCount += quantity;
+466:      vendorStats.licenseCount += quantity;
+469:        vendorStats.activeLicenseCount += quantity;
+493:      const quantity = Number(purchase.purchased_quantity) || 0;
+496:        activeLicenses += quantity;
+498:        expiredLicenses += quantity;
+525:      const quantity = Number(purchase.purchased_quantity) || 0;
+529:        recentLicenseCount += quantity;
+689:      const quantitySold = Number(sale.quantity || 0);
+692:      newSalesStats.totalLicensesSold += quantitySold;
+702:      monthData.licensesSold += quantitySold;
+719:      vendorData.totalLicensesSold += quantitySold;
+734:      clientData.totalLicensesSold += quantitySold;

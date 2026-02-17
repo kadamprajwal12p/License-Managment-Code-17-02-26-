@@ -1,0 +1,388 @@
+node_modules/recharts/types/cartesian/Area.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/Bar.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/Brush.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/CartesianAxis.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/CartesianGrid.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/ErrorBar.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/Line.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/ReferenceArea.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/ReferenceDot.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/ReferenceLine.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/cartesian/Scatter.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/chart/generateCategoricalChart.d.ts(1,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/chart/Sankey.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/chart/SunburstChart.d.ts(1,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/chart/Treemap.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/Customized.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/DefaultLegendContent.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/DefaultTooltipContent.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/Label.d.ts(1,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/LabelList.d.ts(1,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/Legend.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/ResponsiveContainer.d.ts(1,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/Text.d.ts(1,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/component/Tooltip.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/container/Layer.d.ts(1,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/container/Surface.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/numberAxis/Funnel.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/polar/Pie.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/polar/PolarAngleAxis.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/polar/PolarGrid.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/polar/PolarRadiusAxis.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/polar/Radar.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/polar/RadialBar.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/shape/Cross.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/shape/Polygon.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/shape/Rectangle.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/shape/Sector.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/shape/Symbols.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/shape/Trapezoid.d.ts(4,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/recharts/types/util/BarUtils.d.ts(1,8): error TS1259: Module '"C:/Users/USER/Downloads/LMS31/LMS31/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+src/config/index.ts(50,13): error TS1343: The 'import.meta' meta-property is only allowed when the '--module' option is 'es2020', 'es2022', 'esnext', 'system', 'node16', 'node18', 'node20', or 'nodenext'.
+src/config/index.ts(50,25): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/config/index.ts(51,16): error TS1343: The 'import.meta' meta-property is only allowed when the '--module' option is 'es2020', 'es2022', 'esnext', 'system', 'node16', 'node18', 'node20', or 'nodenext'.
+src/config/index.ts(51,28): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/config/index.ts(54,18): error TS1343: The 'import.meta' meta-property is only allowed when the '--module' option is 'es2020', 'es2022', 'esnext', 'system', 'node16', 'node18', 'node20', or 'nodenext'.
+src/config/index.ts(54,30): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/config/index.ts(55,17): error TS1343: The 'import.meta' meta-property is only allowed when the '--module' option is 'es2020', 'es2022', 'esnext', 'system', 'node16', 'node18', 'node20', or 'nodenext'.
+src/config/index.ts(55,29): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/pages/Dashboard.tsx(779,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(780,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(786,12): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(790,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(791,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(792,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(797,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(798,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(799,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(801,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(812,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(831,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(832,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(833,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(834,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(835,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(837,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(838,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(839,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(841,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(843,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(844,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(847,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(848,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(849,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(851,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(852,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(853,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(855,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(857,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(858,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(861,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(862,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(863,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(865,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(866,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(867,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(869,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(871,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(872,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(875,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(876,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(877,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(879,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(880,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(881,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(883,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(885,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(886,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(895,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(896,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(897,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(900,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(901,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(902,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(903,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(906,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(909,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(910,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(911,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(914,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(917,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(918,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(919,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(922,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(927,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(928,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(929,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(932,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(933,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(934,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(935,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(947,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(950,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(955,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(958,45): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(965,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(966,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(969,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(971,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(972,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(973,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(974,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(976,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(979,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(980,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(987,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(998,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(999,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1014,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1015,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1016,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1017,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1022,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1023,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1024,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1025,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1030,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1031,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1032,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1037,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1038,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1039,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1042,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1049,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1050,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1051,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1054,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1055,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1056,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1057,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1058,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1064,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1070,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1079,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1079,51): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1080,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1091,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1092,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1095,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1096,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1097,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1098,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1112,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1119,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1124,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1124,51): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1131,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1132,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1133,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1137,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1138,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1139,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1140,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1141,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1144,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1147,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1150,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1153,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1158,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1160,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1161,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1162,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1163,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1167,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1172,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1175,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1180,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1183,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1197,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1199,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1200,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1203,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1205,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1207,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1208,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1209,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1210,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1212,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1213,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1214,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1216,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1218,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1219,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1222,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1223,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1224,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1226,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1227,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1228,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1230,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1232,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1235,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1240,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1241,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1242,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1244,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1245,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1246,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1248,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1250,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1251,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1256,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1257,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1258,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1260,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1261,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1262,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1264,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1266,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1267,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1274,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1275,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1276,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1279,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1280,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1281,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1282,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1285,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1288,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1289,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1290,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1293,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1296,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1297,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1298,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1301,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1309,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1311,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1312,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1315,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1316,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1317,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1318,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1332,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1339,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1348,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1351,49): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1359,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1360,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1363,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1365,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1366,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1367,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1368,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1369,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1373,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1374,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1379,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1380,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1388,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1389,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1390,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1391,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1392,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1396,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1397,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1402,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1403,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1411,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1412,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1413,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1414,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1415,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1419,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1420,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1425,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1426,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1436,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1437,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1438,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1439,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1440,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1444,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1445,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1450,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1451,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1461,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1462,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1463,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1464,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1465,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1469,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1470,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1480,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1481,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1482,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1483,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1484,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1488,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1489,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1502,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1504,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1505,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1508,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1509,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1510,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1511,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1512,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1517,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1522,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1533,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1537,49): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1539,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1540,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1541,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1548,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1549,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1552,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1553,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1554,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1555,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1569,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1576,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1585,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1588,49): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1597,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1598,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1599,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1603,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1604,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1605,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1606,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1607,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1610,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1613,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1616,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1619,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1624,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1626,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1627,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1628,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1629,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1633,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1638,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1641,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1644,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1647,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1658,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1659,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1660,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1664,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1665,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1666,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1667,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1668,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1671,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1674,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1677,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1680,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1685,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1687,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1688,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1689,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1690,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1694,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1699,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1702,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1705,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pages/Dashboard.tsx(1708,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.

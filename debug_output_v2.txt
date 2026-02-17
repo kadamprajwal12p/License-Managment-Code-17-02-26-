@@ -1,0 +1,17 @@
+[ENV] .env file loaded from: C:\Users\USER\Downloads\LMS31\LMS31\api/../.env
+Environment defaults loaded: EMAIL_MODE=production, APP_URL=https://cybaemtech.net
+[DB] Loaded credentials: host=82.25.105.94, port=3306, db=cybaemtechnet_LMS_Project, user=cybaemtechnet_LMS_Project, password=SET
+=== License Expiration Test ===
+Settings Found:
+- Enabled: Yes
+- Time: 10:46:00
+- Timezone: UTC
+- Configured Days: 45, 30, 15, 7, 5, 1, 0
+
+Licenses in Notification Window (-7 to 45 days):
+- mouse | Ganesh Kale | 2026-01-07 | 0 days left [TRIGGER DAY!]
+- Software | Sujay Palande | 2026-01-07 | 0 days left [TRIGGER DAY!]
+- Software | Nilraj Bhilare | 2026-01-07 | 0 days left [TRIGGER DAY!]
+
+Logs for Today:
+No emails logged today.
